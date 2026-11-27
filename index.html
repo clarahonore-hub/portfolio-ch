@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8">
+<html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Clara Honoré · Portafolio</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500&display=swap">
@@ -76,7 +76,7 @@ a:focus-visible,.contact a:focus-visible{outline:3px solid #6a4fb8;outline-offse
 .langs button[aria-pressed="true"]{background:var(--ink);color:#fff8f0}
 .langs button:focus-visible{outline:3px solid #6a4fb8;outline-offset:2px}
 </style></head><body>
-<nav class="langs" aria-label="Idioma / Language / Langue"><button type="button" data-l="es">ES</button><button type="button" data-l="en">EN</button><button type="button" data-l="fr">FR</button></nav>
+<nav class="langs" aria-label="Idioma / Language / Langue"><button type="button" data-l="en">EN</button><button type="button" data-l="es">ES</button><button type="button" data-l="fr">FR</button></nav>
 <section class="hero">
 <div class="stars"></div>
 <div>
@@ -259,8 +259,8 @@ btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'f
 try{localStorage.setItem('lang',l);}catch(e){}
 }
 btns.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.l);});});
-var s='es';try{s=localStorage.getItem('lang')||'es';}catch(e){}
-set(T[s]||s==='es'?s:'es');
+var s='en';try{s=localStorage.getItem('lang')||'en';}catch(e){}
+set(T[s]||s==='es'?s:'en');
 })();
 </script>
 </body></html>
